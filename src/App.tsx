@@ -1,26 +1,29 @@
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Index from "./pages/index";
-import NotFound from "./pages/NotFound";
-
-const queryClient = new QueryClient();
+import { MotionConfig } from "framer-motion";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import { Navbar } from "@/components/Navbar";
+import { Hero } from "@/components/Hero";
+import { MarqueeStrip } from "@/components/MarqueeStrip";
+import { Projects } from "@/components/Projects";
+import { ProcessStrip } from "@/components/ProcessStrip";
+import { Stack } from "@/components/Stack";
+import { Footer } from "@/components/Footer";
+import { FloatingDock } from "@/components/FloatingDock";
 
 const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
+  <ThemeProvider>
+    <MotionConfig reducedMotion="user">
+      <Navbar />
+      <main>
+        <Hero />
+        <MarqueeStrip />
+        <Projects />
+        <ProcessStrip />
+        <Stack />
+      </main>
+      <Footer />
+      <FloatingDock />
+    </MotionConfig>
+  </ThemeProvider>
 );
 
 export default App;

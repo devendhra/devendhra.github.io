@@ -1,26 +1,27 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Devendhra A | Full-Stack Developer Portfolio</title>
-    <meta name="description" content="Devendhra A - A curious full-stack engineer crafting elegant digital experiences with precision, passion, and performance. Explore my portfolio of innovative web applications." />
+    <meta name="theme-color" content="#060813" />
+    <title>Devendhra A | Full-Stack Developer</title>
+    <meta name="description" content="Devendhra A - Full-Stack Developer building fast, scalable products with Next.js, React, TypeScript, Node.js and Supabase." />
     <meta name="author" content="Devendhra A" />
-    <meta name="keywords" content="Devendhra A, Full-Stack Developer, React, Next.js, Tailwind CSS, Web Developer, Portfolio, Software Engineer" />
-    <link rel="canonical" href="https://devendhra.dev" />
+    <link rel="canonical" href="https://devendhra.me" />
     <link rel="icon" type="image/svg+xml" href="/tab-logo.svg" />
     <meta property="og:title" content="Devendhra A | Full-Stack Developer" />
-    <meta property="og:description" content="A curious full-stack engineer crafting elegant digital experiences with precision, passion, and performance." />
+    <meta property="og:description" content="Full-Stack Developer building fast, scalable products with Next.js, TypeScript, Node.js and Supabase." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@devendhra" />
-    <meta name="twitter:title" content="Devendhra A | Full-Stack Developer" />
-    <meta name="twitter:description" content="A curious full-stack engineer crafting elegant digital experiences." />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <meta name="twitter:card" content="summary" />
+    <script>
+      try {
+        var t = localStorage.getItem("portfolio-theme-mode");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    </script>
   </head>
-
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
